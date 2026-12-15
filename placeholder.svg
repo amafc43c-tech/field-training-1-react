@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="No image available">
+  <rect width="300" height="300" fill="#e2e8f0"/>
+  <g fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle">
+    <text x="150" y="146" font-size="18">No Image</text>
+    <text x="150" y="174" font-size="13">Image not available</text>
+  </g>
+</svg>

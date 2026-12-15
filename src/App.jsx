@@ -146,7 +146,7 @@ export default function App() {
 
   return (
     <CartProvider>
-      <Router>
+      <Router basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
         <div className="app-shell" data-bs-theme={isDarkMode ? 'dark' : 'light'}>
           <NavigationBar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
           <div className="container pb-5">

@@ -73,7 +73,7 @@ function CartPage() {
                     className="cart-thumb border rounded"
                     onError={(event) => {
                       event.currentTarget.onerror = null;
-                      event.currentTarget.src = '/placeholder.svg';
+                      event.currentTarget.src = `${import.meta.env.BASE_URL}placeholder.svg`;
                     }}
                   />
                   <div className="flex-grow-1">

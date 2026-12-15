@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
-const FALLBACK_IMAGE = '/placeholder.svg';
+const FALLBACK_IMAGE = `${import.meta.env.BASE_URL}placeholder.svg`;
 
 export default function AddProductForm({ onAddProduct }) {
   const navigate = useNavigate();

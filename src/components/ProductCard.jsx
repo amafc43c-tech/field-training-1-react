@@ -1,6 +1,6 @@
 import React from 'react';
 
-const FALLBACK_IMAGE = '/placeholder.svg';
+const FALLBACK_IMAGE = `${import.meta.env.BASE_URL}placeholder.svg`;
 
 const ProductCard = ({ title, price, originalPrice, category, image, description, children }) => {
   const discount = originalPrice > price
